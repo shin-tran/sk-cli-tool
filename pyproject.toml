@@ -1,3 +1,11 @@
+[tool.poetry]
+name = "soulknight-save-editor"
+version = "1.0.0"
+description = "Soul Knight Android save game editor tool (Root required)"
+authors = ["Ngoc ShinTran <ngoc@example.com>"]
+readme = "README.md"
+packages = [{include = "sk-cli-tool"}]
+
 [tool.poetry.dependencies]
 python = "^3.13"
 pycryptodome = "^3.23.0"

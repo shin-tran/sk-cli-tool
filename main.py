@@ -1,4 +1,13 @@
 import sys
+
+try:
+    import Crypto
+except ImportError:
+    print("\x1b[31mError: 'pycryptodome' library not installed!\033[0m")
+    print("Please run the following command to install:")
+    print("   poetry install")
+    sys.exit(1)
+
 from utils import elevate_permission
 
 elevate_permission()
