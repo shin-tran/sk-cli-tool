@@ -51,5 +51,5 @@ CHARACTER_LIST = [
 ]
 
 # URLs
-WEAPON_LIST_URL = "https://raw.githubusercontent.com/shin-client/sk-data-extractor/refs/heads/main/output/weapons_7.7.1.json"
-WEAPON_SKIN_URL = "https://raw.githubusercontent.com/shin-client/sk-data-extractor/refs/heads/main/output/weapon_skins_7.7.1.json"
+WEAPON_LIST_URL = "https://raw.githubusercontent.com/shin-client/sk-data-extractor/refs/heads/main/output/7.7.1/weapons.json"
+WEAPON_SKIN_URL = "https://raw.githubusercontent.com/shin-client/sk-data-extractor/refs/heads/main/output/7.7.1/weapon_skins.json"
