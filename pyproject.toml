@@ -1,0 +1,25 @@
+[tool.poetry.dependencies]
+python = "^3.13"
+pycryptodome = "^3.23.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.11.0"
+
+# --- CẤU HÌNH CHO BLACK FORMATTER ---
+[tool.black]
+line-length = 80
+target-version = ['py313']
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.venv
+  | __pycache__
+  | build
+  | dist
+)/
+'''
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

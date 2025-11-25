@@ -40,27 +40,27 @@ menu_actions = {
 while True:
     print("\n--- Soul Knight Editor ---")
     print("0. Save and quit")
-    
+
     menu_keys = list(menu_actions.keys())
-    
+
     for i, desc in enumerate(menu_keys, 1):
         print(f"{i}. {desc}")
-    
+
     try:
         raw = input("Enter a number: ")
         choice = int(raw)
-        
+
         if choice == 0:
             session.save_data()
             break
-            
+
         if 1 <= choice <= len(menu_keys):
             key = menu_keys[choice - 1]
             func = menu_actions[key]
             func(session)
         else:
             print("Invalid number.")
-            
+
     except ValueError:
         print("Please enter a valid integer.")
     except Exception as e:
